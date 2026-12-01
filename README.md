@@ -18,12 +18,12 @@ on the SimpleCue end: you turn OSC on and add a target, and that's it.
 
 ## Download
 
-**[v1.0.4](https://github.com/stoatworks-labs/companion-module-simplecue/releases/tag/v1.0.4)**
+**[v1.0.5](https://github.com/stoatworks-labs/companion-module-simplecue/releases/tag/v1.0.5)**
 
 This release contains:
 
-- [`companion-module-simplecue-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-simplecue/releases/latest/download/companion-module-simplecue-pkg.tgz) — npm package, 55 KB
-- [`simplecue-1.0.4.tgz`](https://github.com/stoatworks-labs/companion-module-simplecue/releases/download/v1.0.4/simplecue-1.0.4.tgz) — npm package, 55 KB
+- [`companion-module-simplecue-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-simplecue/releases/latest/download/companion-module-simplecue-pkg.tgz) — npm package, 56 KB
+- [`simplecue-1.0.5.tgz`](https://github.com/stoatworks-labs/companion-module-simplecue/releases/download/v1.0.5/simplecue-1.0.5.tgz) — npm package, 56 KB
 
 All builds, checksums and release notes: [github.com/stoatworks-labs/companion-module-simplecue/releases](https://github.com/stoatworks-labs/companion-module-simplecue/releases).
 
