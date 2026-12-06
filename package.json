@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "@companion-module/tools": "^3.2.1",
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.2"
   },
   "overrides": {
     "ws": "^8.21.0",
